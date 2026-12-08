@@ -1,0 +1,6 @@
+#include <iostream>
+
+void printHelperMessage()
+{
+    std::cout << "Helper file loaded" << std::endl;
+}
