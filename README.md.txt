@@ -1,5 +1,3 @@
-## Features
+# Student Grades System
 
-- Prints the project name.
-- Prints student grades.
-- Prints student status.
+A simple C++ project for practicing Git undo commands.
