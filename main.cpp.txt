@@ -1,7 +1,8 @@
 #include <iostream>
+using namespace std;
 
 int main()
 {
-    std::cout << "Version 2" << std::endl;
+    cout << "Student Grades System" << endl;
     return 0;
 }
